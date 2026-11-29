@@ -1,9 +1,5 @@
 # Prediksi Harga Close S&P 500 Menggunakan LSTM
 
-Tugas Deep Learning: *RNN and LSTM Practice*
-
-**Nama:** _(isi)_  
-**NIM:** _(isi)_
 
 - Google Colab: https://colab.research.google.com/drive/1rE3PgR-gmlpSkWtrZUQUk6cA-d4h1DIr?usp=sharing
 - Notebook di repositori ini: [LSTM_Prediksi_SP500.ipynb](LSTM_Prediksi_SP500.ipynb)
