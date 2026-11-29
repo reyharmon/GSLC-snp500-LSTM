@@ -218,7 +218,4 @@ model.compile(optimizer=tf.keras.optimizers.Adam(learning_rate=0.001),
 | Seed | 42 |
 | Versi | TensorFlow 2.21.0, yfinance 1.8.0 |
 
-## Referensi
 
-- Hochreiter, S., & Schmidhuber, J. (1997). Long short-term memory. *Neural Computation*, 9(8), 1735–1780.
-- Data: [Yahoo Finance – S&P 500 (^GSPC)](https://finance.yahoo.com/quote/%5EGSPC/history/)
